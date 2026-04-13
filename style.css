@@ -1,0 +1,17 @@
+body {
+    background-color: black;
+}
+#label-input {
+    color: #334155;
+}
+
+#btn-convertir {
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    color: white;
+}
+
+.card {
+    max-width: 500px;
+    width: 100%;
+    background-color: #ffffff;
+}
